@@ -24,5 +24,5 @@ export default defineConfig({
       }
     })
   ],
-  base: "/chequera-digital/"
+  base: "/la-chequera/"
 });
